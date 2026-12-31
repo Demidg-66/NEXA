@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef7ff">
+  <title>NEXA — Панель управления</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true">✦　·　✧　　 ·　✦　　✧　·</div>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="NEXA home"><span class="brand-mark">N</span><span>NEXA</span></a>
+      <span class="status"><i></i> Система готова</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">TELEGRAM GROUP MANAGEMENT</div>
+      <h1>Управляй<br><span>по-новому.</span></h1>
+      <p>Умная защита, модерация и аналитика твоих сообществ — в одном месте.</p>
+      <div class="hero-actions"><button class="primary" id="addGroup">＋ Добавить группу</button><button class="ghost" id="learnMore">Возможности <span>↗</span></button></div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="section-head"><div><div class="eyebrow">OVERVIEW</div><h2>Твоя панель</h2></div><span class="live-pill">● LIVE</span></section>
+    <section class="stats">
+      <article class="stat-card"><span class="stat-icon">▦</span><span class="stat-label">Подключено групп</span><strong id="groupCount">0 <small>/ 2</small></strong><span class="muted">Лимит тарифа FREE</span></article>
+      <article class="stat-card"><span class="stat-icon">◇</span><span class="stat-label">Текущий тариф</span><strong>FREE</strong><span class="muted">Можно улучшить</span></article>
+      <article class="stat-card"><span class="stat-icon">⌁</span><span class="stat-label">Защита</span><strong>Готова</strong><span class="muted">Настройка после подключения</span></article>
+    </section>
+    <section class="section-head"><div><div class="eyebrow">PLANS</div><h2>Выбери свой уровень</h2></div></section>
+    <section class="plans">
+      <article class="plan"><div class="plan-top"><h3>FREE</h3><span>Для старта</span></div><strong>2 <small>группы</small></strong><p>Базовая модерация и защита сообщества.</p><span class="plan-current">Текущий план</span></article>
+      <article class="plan featured"><div class="plan-top"><h3>PRO</h3><span>Для активных</span></div><strong>4 <small>группы</small></strong><p>Расширенные инструменты и автоматизация.</p><button class="plan-button" data-plan="PRO">Подробнее</button></article>
+      <article class="plan"><div class="plan-top"><h3>ULTRA</h3><span>Максимум</span></div><strong>10 <small>групп</small></strong><p>Продвинутый контроль и аналитика.</p><button class="plan-button" data-plan="ULTRA">Подробнее</button></article>
+      <article class="plan"><div class="plan-top"><h3>BUSINESS</h3><span>Командам</span></div><strong>50 <small>групп</small></strong><p>Управление большой сетью сообществ.</p><button class="plan-button" data-plan="BUSINESS">Подробнее</button></article>
+    </section>
+    <section class="notice"><span>✧</span><div><b>Следующий шаг</b><p>Открой NEXA через Telegram-бота и подключи первую группу. Серверная авторизация и управление появятся после настройки backend.</p></div></section>
+    <footer><span>NEXA © 2026</span><span>Built for communities <b>✦</b></span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
